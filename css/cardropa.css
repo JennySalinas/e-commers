@@ -1,0 +1,261 @@
+
+header{
+    background-color: #211d36;
+}
+
+h1{
+    text-align: center;
+    color: #211d36;
+    font-size: 65px;
+}
+
+body {
+ background-color: grey;
+}
+
+.uno {
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 60px;
+    flex-wrap: wrap;
+
+}
+.dos {
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 60px;
+    flex-wrap: wrap;
+
+}
+.tres {
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 60px;
+    flex-wrap: wrap;
+
+}
+
+.cuatro {
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 60px;
+    flex-wrap: wrap;
+
+}
+
+.cinco {
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 130px;
+    flex-wrap: wrap;
+
+}
+
+.seis{
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 130px;
+    flex-wrap: wrap;
+
+}
+.siete{
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 130px;
+    flex-wrap: wrap;
+
+}
+
+.ocho{
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 60px;
+    flex-wrap: wrap;
+
+}
+
+.nueve{
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 60px;
+    flex-wrap: wrap;
+
+}
+
+.diez{
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 60px;
+    flex-wrap: wrap;
+
+
+}
+
+.once{
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 60px;
+    flex-wrap: wrap;
+
+}
+
+.doce{
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 60px;
+    flex-wrap: wrap;
+
+}
+
+.trece{
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 60px;
+    flex-wrap: wrap;
+
+}
+
+.catorce{
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 60px;
+    flex-wrap: wrap;
+
+}
+
+.quince{
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 60px;
+    flex-wrap: wrap;
+
+}
+
+.dieciseis{
+    margin: 20px;
+    padding: 20px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 60px;
+    flex-wrap: wrap;
+
+}
+
+.Remeras {
+    flex: 100%;
+    display: flex;
+    flex-wrap: wrap;
+ 
+}
+
+.Remeras img {
+    height: 300px;
+ 
+}
+
+footer{
+     text-align: center ;
+     font-size: 20px;
+     background-color: rgb(107, 106, 106);
+
+}
+
+
+p{
+    text-align: center;
+    font-size: 20px;
+}

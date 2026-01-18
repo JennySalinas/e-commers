@@ -1,0 +1,294 @@
+
+header{
+    background-color: #211d36;
+}
+
+h1{
+    text-align: center;
+    color: #211d36;
+    font-size: 60px;
+    
+}
+
+body {
+ background-color: grey;
+}
+/*los primeros 1, 2, 3, 4*/
+.uno {
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+.dos {
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50PX;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+.tres {
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+
+
+.cuatro {
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+
+.cinco {
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+.seis{
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+/*5,6,7,8*/
+.siete{
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+
+.ocho{
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+
+.nueve{
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+
+.diez{
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+/*9,10,11,12*/
+.once{
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+
+.doce{
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+
+
+.catorce{
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+/*13,14,15,16*/
+.quince{
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+
+.dieciseis{
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+
+.diecisiete{
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: auto;
+    flex-wrap: wrap;
+
+}
+
+.dieciocho{
+    margin: 22px;
+    padding: 22px;
+    border: 0px solid rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    background-color: rgb(126, 107, 124);
+    text-align: left 150px;
+    cursor: pointer;
+    position: relative;
+    left: 50px;
+    right: 50px;
+    flex-wrap: wrap;
+
+}
+
+
+.Accesorios {
+    flex: 100%;
+    display: flex;
+    flex-wrap: wrap;
+ 
+}
+
+.Accesorios img {
+    height: 300px;
+ 
+}
+
+footer{
+
+    text-align: center;
+    font-size: 20px;
+    background-color: rgb(107, 106, 106);
+}
+
+p{
+    text-align: center;
+    font-size: 20px;
+}
